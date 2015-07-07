@@ -7,6 +7,8 @@ Facebook Debugger (https://developers.facebook.com/tools/debug)
 
 ## Twitter 
 
+**message** - Tweeter message (max 140 characters minus length of link)
+
 **title** - Title of content (max 70 characters) `twitter:title`
 
 **description** – Description of content (maximum 200 characters) `twitter:description`
