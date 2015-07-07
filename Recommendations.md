@@ -1,4 +1,3 @@
-# Recommendations
 
 ## Facebook
 Image size – 1,200 x 628
