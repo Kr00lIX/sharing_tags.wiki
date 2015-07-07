@@ -12,3 +12,6 @@ Image size – 800 x 1,200
 
 ## Instagram
 Image size – 1,200 x 1,200
+
+## Vkontakte
+Image size – 537 x 240
